@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171a12">
+  <meta name="description" content="El capítulo 1 de Los Backrooms Fumados llega el 23 de diciembre.">
+  <title>Los Backrooms Fumados — Capítulo 1</title>
+  <style>
+    :root { color-scheme: dark; --acid: #d7ed72; --cream: #f2eddb; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 28px; color: var(--cream); background: #171a12;
+      font-family: "Trebuchet MS", Arial, sans-serif; overflow: hidden;
+    }
+    body::before {
+      content: ""; position: fixed; inset: -20%; z-index: -2;
+      background:
+        radial-gradient(ellipse at 50% 20%, #7c8043aa 0%, transparent 42%),
+        repeating-linear-gradient(90deg, transparent 0 11%, #ffffff06 11.1% 11.3%, transparent 11.4% 23%),
+        linear-gradient(180deg, #363722, #1a1b13 70%);
+      filter: blur(2px); transform: perspective(700px) rotateX(7deg) scale(1.15);
+    }
+    body::after { content: ""; position: fixed; inset: 0; z-index: -1; background: radial-gradient(ellipse, transparent 25%, #0009 100%); }
+    .card {
+      width: min(760px, 100%); padding: clamp(32px, 8vw, 76px) clamp(24px, 8vw, 82px);
+      text-align: center; border: 1px solid #e8e5bb38; background: #191b14c9;
+      box-shadow: 0 25px 100px #0009, inset 0 0 55px #d5e66e0a; backdrop-filter: blur(8px);
+    }
+    .label { color: var(--acid); font-size: .75rem; font-weight: 800; letter-spacing: .28em; text-transform: uppercase; }
+    h1 { margin: 24px 0 16px; font-size: clamp(2.4rem, 8vw, 5.7rem); line-height: .96; letter-spacing: -.055em; text-transform: uppercase; }
+    h1 span { display: block; color: var(--acid); }
+    .subtitle { margin: 0; color: #d5d1bd; font-size: clamp(1rem, 2.4vw, 1.25rem); }
+    .date { display: inline-block; margin: 38px 0 0; padding: 13px 22px; border: 1px solid var(--acid); color: var(--acid); font-weight: 800; font-size: clamp(1.05rem, 3vw, 1.4rem); letter-spacing: .1em; text-transform: uppercase; }
+    .note { margin: 28px 0 0; color: #a9a791; font-size: .85rem; letter-spacing: .08em; }
+    .light { position: fixed; top: -110px; left: 50%; width: 360px; height: 240px; transform: translateX(-50%); background: #e6ed9c1b; filter: blur(45px); pointer-events: none; }
+    @media (max-width: 480px) { body { padding: 18px; } .card { padding-block: 48px; } }
+  </style>
+</head>
+<body>
+  <div class="light" aria-hidden="true"></div>
+  <main class="card">
+    <div class="label">Una señal en el pasillo</div>
+    <h1>Los Backrooms <span>Fumados</span></h1>
+    <p class="subtitle">El capítulo 1 está a punto de abrir otra puerta.</p>
+    <div class="date">Sale el 23 de diciembre</div>
+    <p class="note">No pierdas de vista la salida.</p>
+  </main>
+</body>
+</html>
